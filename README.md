@@ -1,4 +1,4 @@
-# dashboard-
+# dashboard- data analysis of ethans course 
 
 <p align="center">
   <img 
